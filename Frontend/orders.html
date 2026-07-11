@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track your current orders and view order history on Foodie Express.">
+    <title>Orders — Foodie Express</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body data-page="orders">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand"><i class="fas fa-fire-flame-curved"></i><span>Foodie Express</span></a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a><a href="restaurants.html">Restaurants</a><a href="cart.html">Cart</a><a href="orders.html" class="active">Orders</a><a href="dashboard.html">Dashboard</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart"><i class="fas fa-shopping-bag"></i><span class="cart-badge" id="cart-badge">0</span></a>
+            <button class="nav-user" id="nav-user"><i class="fas fa-user"></i> Login</button>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>My Orders</h1>
+        <p>Track your current orders and view history</p>
+    </div>
+
+    <!-- Orders List -->
+    <div class="orders-container" id="orders-list">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand"><h3><i class="fas fa-fire-flame-curved"></i> Foodie Express</h3><p>Your favourite food, delivered fast. We connect you with the best restaurants in your city.</p><div class="footer-socials"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+            <div class="footer-column"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="restaurants.html">Restaurants</a></li><li><a href="cart.html">My Cart</a></li><li><a href="orders.html">My Orders</a></li><li><a href="dashboard.html">Admin Dashboard</a></li></ul></div>
+            <div class="footer-column"><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Refund Policy</a></li></ul></div>
+            <div class="footer-column"><h4>Contact Us</h4><div class="contact-item"><i class="fas fa-phone"></i><span>+91 98765 43210</span></div><div class="contact-item"><i class="fas fa-envelope"></i><span>support@foodieexpress.in</span></div><div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>KPHB Colony, Hyderabad</span></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Foodie Express. All rights reserved.</p><div class="footer-payments"><span>We accept:</span><div class="payment-icons"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-paypal"></i><i class="fab fa-google-pay"></i><i class="fab fa-cc-apple-pay"></i></div></div></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

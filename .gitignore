@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Python/Django caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+
+# Local database files
+db.json
